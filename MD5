@@ -1,0 +1,9 @@
+a4c8e14d28dd9ab4667ffafe89e35cdc *DESCRIPTION
+11f61ddc37ace074210d207f92dfd977 *NAMESPACE
+b60959dede24f995c9ee98eec1ed41c3 *R/network_estimate.R
+0807fd9b969a8641a4adb0bcb037d90b *R/network_estimate_BIC.R
+ad30c5008a4f56e3ff57b7baf329b14e *R/semi_estimation.R
+eddee527f9e83b43c53715f06c94e977 *man/MSN-package.Rd
+3c8e9489b1d1f8eb0684426dc6a29734 *man/network_estimate.Rd
+7a3fc04e8121584b5b40673628e1f478 *man/network_estimate_BIC.Rd
+d7830d70f39257faf7749e04a8f4ab3c *man/semi_estimation.Rd
